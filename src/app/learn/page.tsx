@@ -9,7 +9,7 @@ export const metadata = {
 export default function LearnIndex() {
   return (
     <main className="container mx-auto max-w-4xl px-4 py-16">
-      <h1 className="text-3xl font-bold mb-4">Learn: Number Systems & Conversions</h1>
+      <h1 className="text-3xl font-bold mb-4">AYESHA NOOR</h1>
 
       <p className="text-base text-muted-foreground mb-6">
         This section is designed for students who want to understand and master number conversions between
